@@ -1,0 +1,12 @@
+{
+  "durationMs": 55000,
+  "required": ["Station ID", "Opening Music", "Credits"],
+  "silence": [{"startMs": 28000, "endMs": 32000}],
+  "cues": [
+    {"name":"Station ID","track":"voice","startMs":0,"endMs":2400},
+    {"name":"Opening Music","track":"music","startMs":2000,"endMs":7000},
+    {"name":"Host Introduction","track":"voice","startMs":2250,"endMs":14000},
+    {"name":"Segment Sting","track":"music","startMs":31000,"endMs":33000},
+    {"name":"Outro","track":"music","startMs":52500,"endMs":56000}
+  ]
+}
